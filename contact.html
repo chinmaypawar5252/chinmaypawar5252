@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className += " js";</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appointments — RNVJC</title>
+<meta name="description" content="The RNVJC salon receives four guests a day, by appointment, Tuesday to Saturday. Request an appointment, a commission or a restoration.">
+<meta name="theme-color" content="#FAF8F5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314110F'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='%23A2865C' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;350;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__inner">
+    <a class="wordmark" href="index.html" aria-label="RNVJC — home">
+      RNVJC
+      <small>Maison · MMXXV</small>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="collection.html">Collection</a>
+      <a href="atelier.html">Atelier</a>
+      <a href="index.html#craft">Craft</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+
+    <div class="header__end">
+      <a class="link-u header__cta" href="#appointment">Book an appointment</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__list" aria-label="Overlay">
+    <a href="index.html">Home</a>
+    <a href="collection.html">Collection</a>
+    <a href="atelier.html">Atelier</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="menu__meta">
+    <span>12 Rue Saint-Honoré, Paris</span>
+    <a href="mailto:clients@rnvjc.com">clients@rnvjc.com</a>
+    <a href="tel:+33100000000">+33 1 00 00 00 00</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="page-hero shell">
+    <p class="crumbs"><a href="index.html">Maison</a> &nbsp;/&nbsp; Appointments</p>
+    <h1 class="page-hero__title">Take tea<br>with the house</h1>
+    <p class="lede measure">
+      The salon receives four guests a day. Write to us and a client advisor will
+      answer personally, within two business days.
+    </p>
+  </section>
+
+  <section class="section--tight shell" id="appointment">
+    <hr class="rule" data-reveal="line">
+
+    <div class="contact-grid" style="margin-top:clamp(3rem,7vh,5rem)">
+
+      <div data-reveal>
+        <p class="kicker kicker--gold">Enquiry</p>
+        <h2 class="display" style="font-size:var(--t-xl); margin-block:1.25rem 1.5rem;">
+          Tell us what brings you
+        </h2>
+        <p class="measure" style="color:var(--ink-soft)">
+          Whether you have a number in mind, a commission to discuss, or a piece
+          that needs the bench again — this reaches the same three people.
+        </p>
+
+        <dl class="info-list" style="margin-top:clamp(2.5rem,5vh,3.5rem)">
+          <div><dt>Salon</dt><dd>12 Rue Saint-Honoré<br>75001 Paris, France</dd></div>
+          <div><dt>Hours</dt><dd>Tuesday — Saturday<br>10.00 — 18.00</dd></div>
+          <div><dt>Atelier visits</dt><dd>Thursday mornings, two guests</dd></div>
+          <div><dt>Telephone</dt><dd><a href="tel:+33100000000">+33 1 00 00 00 00</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:clients@rnvjc.com">clients@rnvjc.com</a></dd></div>
+        </dl>
+      </div>
+
+      <form class="form" data-validate novalidate data-reveal style="--d:120ms">
+        <div class="form-grid">
+          <div class="field">
+            <label for="firstname">First name</label>
+            <input type="text" id="firstname" name="firstname" autocomplete="given-name" placeholder="Camille" required>
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="lastname">Last name</label>
+            <input type="text" id="lastname" name="lastname" autocomplete="family-name" placeholder="Rousseau" required>
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="phone">Telephone <span style="text-transform:none; letter-spacing:0">(optional)</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+33 6 00 00 00 00">
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="purpose">Purpose of visit</label>
+            <select id="purpose" name="purpose" required>
+              <option value="">Please select</option>
+              <option>Salon appointment</option>
+              <option>Bespoke commission</option>
+              <option>Enquiry about a piece</option>
+              <option>Care &amp; restoration</option>
+              <option>Atelier visit</option>
+            </select>
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="date">Preferred date</label>
+            <input type="date" id="date" name="date" required>
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="5" placeholder="A few words on what you are looking for." required></textarea>
+          <span class="field__error" aria-live="polite"></span>
+        </div>
+
+        <p class="form__note">
+          We keep no mailing list and share nothing with anyone. Your note is read
+          by a client advisor and answered by the same person.
+        </p>
+
+        <div style="display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap;">
+          <button class="btn btn--solid" type="submit">Send enquiry</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+    </div>
+  </section>
+
+  <section class="section shell">
+    <div class="section-head">
+      <div>
+        <p class="kicker kicker--gold">Good to know</p>
+        <h2 class="display" style="font-size:var(--t-xl); margin-top:1rem;">Before you come</h2>
+      </div>
+    </div>
+
+    <div class="pieces pieces--three" style="--line: var(--line)">
+      <div data-reveal>
+        <h3 class="piece__name" style="margin-bottom:0.75rem">Nothing is sold on a first visit</h3>
+        <p style="color:var(--ink-soft)">
+          A first appointment is an hour of looking, handling and asking. If a
+          piece is right, it will still be right in a fortnight.
+        </p>
+      </div>
+      <div data-reveal style="--d:100ms">
+        <h3 class="piece__name" style="margin-bottom:0.75rem">Ask for a number in advance</h3>
+        <p style="color:var(--ink-soft)">
+          Pieces live in the safe, not the window. Tell us which numbers interest
+          you and they will be waiting on the table.
+        </p>
+      </div>
+      <div data-reveal style="--d:200ms">
+        <h3 class="piece__name" style="margin-bottom:0.75rem">Bring the piece you already own</h3>
+        <p style="color:var(--ink-soft)">
+          Restoration of an RNVJC object is carried out in-house and without
+          charge, whatever its age or the number of hands it has passed through.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight band">
+    <div class="shell" style="text-align:center; padding-block:clamp(4rem,10vh,7rem);">
+      <p class="kicker" data-reveal>Rue Saint-Honoré</p>
+      <h2 class="display" data-reveal style="--d:100ms; font-size:var(--t-xxl); margin-block:1.5rem 2rem;">
+        Second floor,<br><span class="serif-italic" style="color:var(--gold-light)">no sign on the door</span>
+      </h2>
+      <p class="lede" data-reveal style="--d:200ms; margin-inline:auto; max-width:52ch;">
+        Ring the bell marked <em>Maison R.</em> and take the stair on the left of
+        the courtyard.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer__top">
+      <div class="footer__mark">RNVJC</div>
+
+      <div class="footer__cols">
+        <div>
+          <h4>Maison</h4>
+          <ul>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="atelier.html">Atelier</a></li>
+            <li><a href="index.html#craft">Savoir-faire</a></li>
+            <li><a href="index.html#journal">Journal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Client</h4>
+          <ul>
+            <li><a href="contact.html">Appointments</a></li>
+            <li><a href="contact.html">Commissions</a></li>
+            <li><a href="contact.html">Care &amp; restoration</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Salon</h4>
+          <ul>
+            <li>12 Rue Saint-Honoré</li>
+            <li>75001 Paris, France</li>
+            <li><a href="tel:+33100000000">+33 1 00 00 00 00</a></li>
+            <li><a href="mailto:clients@rnvjc.com">clients@rnvjc.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Maison RNVJC</span>
+      <span>Independent since MMXXV</span>
+      <span>Paris</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
